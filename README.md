@@ -42,4 +42,21 @@ M.S. Ramaiah Institute of Technology, Bengaluru
 
 ---
 
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rajuvs194-star&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajuvs194-star&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajuvs194-star&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
 ⭐ Always learning, building, and exploring new technologies.
