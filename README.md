@@ -81,3 +81,31 @@ M.S. Ramaiah Institute of Technology, Bengaluru
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
+
+---
+
+## 🏅 Certifications & Achievements
+
+- Google Cloud learning and workspace training
+- Generative AI and Machine Learning learning experience
+- Research publications in Artificial Intelligence and Deep Learning
+- Co-Inventor – Low-Power Real-Time Video Anomaly Detection Patent Application
+- Research interests in Cybersecurity, Computer Vision and Explainable AI
+
+---
+
+## 🎯 Current Interests
+
+- Artificial Intelligence & Deep Learning
+- Cybersecurity & Network Security
+- Explainable AI (XAI)
+- Edge AI & Computer Vision
+- Research and Development
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: https://github.com/rajuvs194-star
+- Email: YOUR_EMAIL
