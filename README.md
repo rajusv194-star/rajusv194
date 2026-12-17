@@ -60,3 +60,24 @@ M.S. Ramaiah Institute of Technology, Bengaluru
 ---
 
 ⭐ Always learning, building, and exploring new technologies.
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajuvs194-star&theme=tokyonight&hide_border=true" width="80%" />
+</p>
+
+---
+
+## 💻 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sv-raja-3b8484369/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:rajuvs194@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
